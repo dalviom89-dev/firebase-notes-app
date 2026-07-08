@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | Firebase Notes</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Header -->
+
+    <div class="top-bar">
+
+        <div>
+
+            <h2>
+                <i class="fa-solid fa-note-sticky"></i>
+                My Notes
+            </h2>
+
+            <p id="userEmail"></p>
+
+        </div>
+
+        <button class="logout-btn" onclick="logout()">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Logout
+
+        </button>
+
+    </div>
+
+    <!-- Search -->
+
+    <div class="search-container">
+
+        <input
+        type="text"
+        id="search"
+        class="search-box"
+        placeholder="Search Notes..."
+        onkeyup="searchNotes()">
+
+    </div>
+
+    <!-- Add Note -->
+
+    <div class="note-form">
+
+        <input
+        type="text"
+        id="title"
+        placeholder="Enter Note Title">
+
+        <textarea
+        id="note"
+        placeholder="Write your note here..."></textarea>
+
+        <button
+        id="saveBtn"
+        onclick="addNote()">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Add Note
+
+        </button>
+
+    </div>
+
+    <!-- Notes -->
+
+    <div
+    id="notes"
+    class="notes-grid">
+
+    </div>
+
+</div>
+
+<script type="module" src="js/firebase-config.js"></script>
+<script type="module" src="js/dashboard.js"></script>
+
+</body>
+
+</html>
